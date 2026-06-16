@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>电子黑板</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="toolbar">
+      <div class="tool-group">
+        <button class="tool-btn active" data-tool="pen" title="画笔">✏️</button>
+        <button class="tool-btn" data-tool="eraser" title="橡皮">🧹</button>
+      </div>
+      <div class="tool-group colors">
+        <button class="color-btn active" data-color="#f5f5f0" style="--c:#f5f5f0" title="白粉笔"></button>
+        <button class="color-btn" data-color="#ff6b6b" style="--c:#ff6b6b" title="红粉笔"></button>
+        <button class="color-btn" data-color="#ffd93d" style="--c:#ffd93d" title="黄粉笔"></button>
+        <button class="color-btn" data-color="#6bcb77" style="--c:#6bcb77" title="绿粉笔"></button>
+        <button class="color-btn" data-color="#4d96ff" style="--c:#4d96ff" title="蓝粉笔"></button>
+      </div>
+      <div class="tool-group">
+        <label class="size-label">粗细<input type="range" id="brushSize" min="2" max="30" value="4"></label>
+      </div>
+      <div class="tool-group actions">
+        <button id="undoBtn" title="撤销">↩</button>
+        <button id="clearBtn" title="清屏">🗑</button>
+        <button id="exportBtn" title="导出图片">💾</button>
+      </div>
+    </header>
+    <main class="board-wrap">
+      <canvas id="board"></canvas>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
